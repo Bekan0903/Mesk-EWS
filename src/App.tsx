@@ -10,6 +10,7 @@ import { LogisticsPage } from './pages/LogisticsPage';
 import { AiBriefPage } from './pages/AiBriefPage';
 import { api } from './services/api';
 import { useLanguage } from './i18n';
+import { BrandLogo } from './components/BrandLogo';
 import {
   AiRecommendation,
   DashboardSummary,
@@ -152,12 +153,11 @@ export default function App() {
 
         {isLoading ? (
           <div className="flex min-h-[32rem] flex-col items-center justify-center gap-6">
-            {/* Premium loading animation */}
-            <div className="relative">
-              <div className="h-16 w-16 rounded-full border-4 border-line" />
-              <div className="absolute inset-0 h-16 w-16 rounded-full border-4 border-transparent border-t-field animate-spin" />
-              <div className="absolute inset-2 flex items-center justify-center">
-                <div className="h-3 w-3 rounded-full bg-field animate-pulse" />
+            <div className="relative flex flex-col items-center gap-5">
+              <BrandLogo variant="mark" className="animate-pulse" priority />
+              <div className="relative h-10 w-10">
+                <div className="h-10 w-10 rounded-full border-4 border-line" />
+                <div className="absolute inset-0 h-10 w-10 rounded-full border-4 border-transparent border-t-field animate-spin" />
               </div>
             </div>
             <div className="text-center space-y-2">
@@ -222,10 +222,8 @@ export default function App() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
             <div>
-              <p className="font-display text-lg font-bold text-ink">
-                Mesk
-              </p>
-              <p className="mt-1 text-xs text-soft">
+              <BrandLogo variant="footer" />
+              <p className="mt-2 text-xs text-soft">
                 {t.brand.footerTagline}
               </p>
             </div>

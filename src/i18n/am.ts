@@ -2,10 +2,10 @@ import type { TranslationDict } from './en';
 
 export const am: TranslationDict = {
   brand: {
-    tagline: 'የሳር ትንበያ እና የመኖ ሎጂስቲክስ',
-    footerTagline: 'የእንስሳት ጠባቂ የሳር መረጃ መድረክ',
+    tagline: 'Cultivating Intelligence · Driving Innovation',
+    footerTagline: 'Cultivating Intelligence · Driving Innovation',
     footerBuilt: 'ለኢትዮጵያ የእንስሳት ጠባቂ ስርዓቶች ጽናት የተሰራ',
-    landingFooter: 'የእንስሳት ጠባቂ የሳር መረጃ · ፎቶዎች ከመስክ',
+    landingFooter: 'Cultivating Intelligence · Driving Innovation',
     ensembleForecast: 'ኤንሰምብል ትንበያ',
     cvrpRouting: 'CVRP መንገድ'
   },
@@ -107,9 +107,9 @@ export const am: TranslationDict = {
     slideshowProgress: 'የስላይድዋዝ አገናኘ'
   },
   app: {
-    loadingTitle: 'Mesk በመጫን ላይ',
+    loadingTitle: 'MESK AI በመጫን ላይ',
     loadingSubtitle: 'የሳተላይት መረጃ · የአየር ምግቦች · የትንበያ ሞዴሎች በመጀመር ላይ',
-    connectionError: 'ከ Mesk አገልግሎቶች ጋር መገናኘት አልተቻለም። አገልጋዩ እየሰራ መሆኑን ያረጋግጡ።'
+    connectionError: 'ከ MESK AI አገልግሎቶች ጋር መገናኘት አልተቻለም። አገልጋዩ እየሰራ መሆኑን ያረጋግጡ።'
   },
   overview: {
     kicker: 'የትእዛዝ አጠቃላይ እይታ',
@@ -262,7 +262,7 @@ export const am: TranslationDict = {
     recommendedAction: 'የሚሰጡ እርምጃ',
     feedDistribution: 'የመኖ ማሰራጨት',
     plainLanguage: 'የአንድድ ቋንቋ ማጠቃለያ',
-    generatedBy: 'በ Mesk የተቻቸት ላይ',
+    generatedBy: 'በ MESK AI የተቻቸት ላይ',
     priorityLabel: '{level}',
     reportId: 'መለያ: {id}',
     narrativeIntro: '{summary}',

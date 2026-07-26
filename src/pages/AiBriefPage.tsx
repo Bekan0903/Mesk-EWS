@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { DistrictData, AiRecommendation } from '../types';
-import { FileText, CheckCircle2, ShieldAlert, Printer, Brain, Sparkles, AlertTriangle, Target, Truck, Calendar } from 'lucide-react';
+import { FileText, CheckCircle2, ShieldAlert, Printer, Brain, AlertTriangle, Target, Truck, Calendar } from 'lucide-react';
 import { InterventionImpactPanel } from '../components/InterventionImpactPanel';
 import axios from 'axios';
 import { useLanguage } from '../i18n';
@@ -98,8 +98,7 @@ export const AiBriefPage: React.FC<AiBriefPageProps> = ({ districts, timelineDay
                 <div className="space-y-3">
                   {/* Breadcrumb */}
                   <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-field bg-field-soft px-3 py-1.5 rounded-full">
-                    <Sparkles className="h-3.5 w-3.5" />
-                    Mesk · {t.brief.decisionSupport}
+                    MESK AI · {t.brief.decisionSupport}
                   </span>
 
                   <h1 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-ink">

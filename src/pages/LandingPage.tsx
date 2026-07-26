@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'motion/react';
 import { ArrowRight, Satellite, Brain, Truck, Shield, Sparkles } from 'lucide-react';
 import { useLanguage } from '../i18n';
 import { LanguageSwitcher } from '../components/LanguageSwitcher';
+import { BrandLogo } from '../components/BrandLogo';
 
 interface LandingPageProps {
   onEnter: () => void;
@@ -119,34 +120,24 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onEnter }) => {
             <span className="text-xs font-medium text-white/80 tracking-wide">{t.landing.liveMonitoring}</span>
           </motion.div>
 
-          {/* Main headline */}
-          <motion.p
-            className="font-display text-6xl font-bold tracking-tight text-white sm:text-7xl md:text-8xl lg:text-9xl"
-            style={{ lineHeight: 0.95 }}
+          {/* Brand — one mark + one wordmark */}
+          <motion.div
+            className="max-w-xl"
             initial={{ opacity: 0, y: 32 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.9, delay: 0.35, ease: [0.22, 1, 0.36, 1] }}
           >
-            <span
-              style={{
-                background: 'linear-gradient(135deg, #ffffff, #4ade80, #86efac)',
-                WebkitBackgroundClip: 'text',
-                WebkitTextFillColor: 'transparent',
-                backgroundClip: 'text',
-              }}
-            >
-              Mesk
-            </span>
-          </motion.p>
+            <BrandLogo variant="hero" priority />
+          </motion.div>
 
-          <motion.h1
-            className="mt-5 max-w-2xl font-display text-2xl font-semibold tracking-tight text-white/95 sm:text-3xl md:text-4xl lg:text-5xl"
+          <motion.p
+            className="mt-6 max-w-2xl font-display text-2xl font-semibold tracking-tight text-white/95 sm:text-3xl md:text-4xl"
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.5, ease: [0.22, 1, 0.36, 1] }}
           >
             {t.landing.headline}
-          </motion.h1>
+          </motion.p>
 
           <motion.p
             className="mt-4 max-w-lg text-base leading-relaxed text-white/70 sm:text-lg"
@@ -338,8 +329,8 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onEnter }) => {
       <footer className="border-t border-line-subtle px-6 py-10 sm:px-10">
         <div className="mx-auto max-w-6xl flex flex-col sm:flex-row items-center justify-between gap-4">
           <div>
-            <p className="font-display text-lg font-bold text-ink">Mesk</p>
-            <p className="mt-1 text-xs text-soft">{t.brand.landingFooter}</p>
+            <BrandLogo variant="footer" />
+            <p className="mt-2 text-xs text-soft">{t.brand.landingFooter}</p>
           </div>
           <div className="flex items-center gap-4 text-xs text-muted">
             <span>Sentinel-2</span>

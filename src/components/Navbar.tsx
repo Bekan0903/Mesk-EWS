@@ -7,6 +7,7 @@ import {
 import { SystemStatus } from '../types';
 import { useLanguage } from '../i18n';
 import { LanguageSwitcher } from './LanguageSwitcher';
+import { BrandLogo } from './BrandLogo';
 
 interface NavbarProps {
   activeTab: string;
@@ -58,21 +59,11 @@ export const Navbar: React.FC<NavbarProps> = ({
             <button
               type="button"
               onClick={onGoHome}
-              className="group flex min-w-0 items-center gap-3 rounded-xl text-left transition-all duration-200 hover:bg-field-soft/50"
+              className="group relative flex min-w-0 items-center rounded-xl py-1 pr-2 text-left transition-opacity duration-200 hover:opacity-90"
               title={t.nav.backHome}
             >
-              <div className="relative flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-field to-gradient-accent shadow-lg shadow-field/20 transition-transform group-hover:scale-105">
-                <span className="font-display text-sm font-bold tracking-[0.15em] text-white">M</span>
-                <div className="absolute -right-0.5 -top-0.5 h-2.5 w-2.5 rounded-full border-2 border-panel bg-ok animate-pulse" />
-              </div>
-              <div className="min-w-0">
-                <h1 className="font-display text-xl font-bold tracking-tight text-ink">
-                  Mesk
-                </h1>
-                <p className="hidden truncate text-xs text-muted sm:block font-medium">
-                  {t.brand.tagline}
-                </p>
-              </div>
+              <BrandLogo variant="nav" priority />
+              <span className="absolute -right-0.5 top-1 h-2.5 w-2.5 rounded-full border-2 border-panel bg-ok animate-pulse" />
             </button>
 
             {/* Status indicators — Desktop */}
